@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أنواع الري</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="Irrigation.css" />
+  </head>
+
+  <body>
+    <section class="irrigation-section">
+      <div class="container">
+        <header class="section-header">
+          <h1>أنواع الري</h1>
+          <p>مرجع شامل لطرق الري المختلفة وكيفية وصول الماء للتربة</p>
+        </header>
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">الكل</button>
+          <button class="filter-btn" data-filter="surface">ري سطحي</button>
+          <button class="filter-btn" data-filter="sprinkler">ري بالرش</button>
+          <button class="filter-btn" data-filter="localized">
+            ري موضعي وتحت سطحي
+          </button>
+        </div>
+        
+        <div class="cards-grid">
+          <!-- 1. الري بالغمر -->
+          <article class="card" data-category="surface">
+            <div class="card-header green">
+              <div class="icon-box"><i class="fa-solid fa-water"></i></div>
+              <div>
+                <h2>الري بالغمر</h2>
+                <span>Flood Irrigation</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>
+                يُضاف الماء على الحقل كله ليتسرب في التربة، ومن صوره الغمر
+                العشوائي، والغمر الكنتوري، والشرائح، والأحواض.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="source-badge"
+                >المصدر: منظمة الأغذية والزراعة (FAO)</span
+              >
+              <a
+                href="https://www.fao.org/4/t0551e/t0551e07.htm"
+                target="_blank"
+                >https://www.fao.org/4/t0551e/t0551e07.htm</a
+              >
+            </div>
+          </article>
+
+          <!-- 2. الري بالرش -->
+          <article class="card" data-category="sprinkler">
+            <div class="card-header teal">
+              <div class="icon-box"><i class="fa-solid fa-shower"></i></div>
+              <div>
+                <h2>الري بالرش</h2>
+                <span>Sprinkler Irrigation</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>
+                يُضاف الماء على هيئة رذاذ يصل إلى التربة تقريباً مثل المطر،
+                ويُضبط معدل الإضافة بحيث لا يتكوّن تجمع للماء (برك) على سطح
+                التربة.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="source-badge"
+                >المصدر: منظمة الأغذية والزراعة (FAO)</span
+              >
+              <a
+                href="https://www.fao.org/4/t0551e/t0551e07.htm"
+                target="_blank"
+                >https://www.fao.org/4/t0551e/t0551e07.htm</a
+              >
+            </div>
+          </article>
+
+          <!-- 3. الري بالتنقيط -->
+          <article class="card" data-category="localized">
+            <div class="card-header olive">
+              <div class="icon-box"><i class="fa-solid fa-droplet"></i></div>
+              <div>
+                <h2>الري بالتنقيط (الموضعي)</h2>
+                <span>Drip Irrigation</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>
+                يُضاف الماء حول كل نبات أو مجموعة نباتات بحيث تبتل منطقة الجذور
+                فقط، بواسطة النقاطات أو الفقاعات أو الرشاشات الصغيرة، ويُضبط
+                معدل الإضافة على احتياج النبات من الماء لتقليل الفاقد بالتسرب
+                العميق.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="source-badge"
+                >المصدر: منظمة الأغذية والزراعة (FAO)</span
+              >
+              <a
+                href="https://www.fao.org/4/t0551e/t0551e07.htm"
+                target="_blank"
+                >https://www.fao.org/4/t0551e/t0551e07.htm</a
+              >
+            </div>
+          </article>
+
+          <!-- 4. الري المحوري والآلي -->
+          <article class="card" data-category="sprinkler">
+            <div class="card-header slate">
+              <div class="icon-box">
+                <i class="fa-solid fa-arrows-rotate"></i>
+              </div>
+              <div>
+                <h2>الري المحوري والآلي</h2>
+                <span>Center Pivot Irrigation</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>
+                نوع من الري بالرش، يوزع فيه الماء بنظام رش آلي عالي الأتمتة
+                يتحرك حول محور مركزي.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="source-badge"
+                >المصدر: منظمة الأغذية والزراعة (FAO)</span
+              >
+              <a
+                href="https://www.fao.org/4/t0551e/t0551e07.htm"
+                target="_blank"
+                >https://www.fao.org/4/t0551e/t0551e07.htm</a
+              >
+            </div>
+          </article>
+
+          <!-- 5. الري تحت السطحي -->
+          <article class="card" data-category="localized">
+            <div class="card-header sand">
+              <div class="icon-box"><i class="fa-solid fa-seedling"></i></div>
+              <div>
+                <h2>الري تحت السطحي</h2>
+                <span>Subsurface Irrigation</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>
+                يُضاف الماء تحت منطقة الجذور، فيرطب منطقة الجذور بالصعود الشعري،
+                عن طريق قنوات أو مواسير مدفونة تحت سطح التربة.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="source-badge"
+                >المصدر: منظمة الأغذية والزراعة (FAO)</span
+              >
+              <a
+                href="https://www.fao.org/4/t0551e/t0551e07.htm"
+                target="_blank"
+                >https://www.fao.org/4/t0551e/t0551e07.htm</a
+              >
+            </div>
+          </article>
+
+          <!-- 6. الري بالأخاديد -->
+          <article class="card" data-category="surface">
+            <div class="card-header tan">
+              <div class="icon-box">
+                <i class="fa-solid fa-bars-staggered"></i>
+              </div>
+              <div>
+                <h2>الري بالأخاديد</h2>
+                <span>Furrow Irrigation</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <p>
+                يُضاف الماء بين الخطوط المرتفعة (مثل الأخاديد المستوية
+                والمتدرجة، والأخاديد الكنتورية، والأخاديد المموجة)، ويصل الماء
+                إلى الخط المرتفع حيث تتركز جذور النبات بالخاصية الشعرية.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="source-badge"
+                >المصدر: منظمة الأغذية والزراعة (FAO)</span
+              >
+              <a
+                href="https://www.fao.org/4/t0551e/t0551e07.htm"
+                target="_blank"
+                >https://www.fao.org/4/t0551e/t0551e07.htm</a
+              >
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <script src="Irrigation.js"></script>
+  </body>
+</html>

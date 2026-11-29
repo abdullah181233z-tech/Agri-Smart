@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>knowledge</title>
+    <style>
+      .containr {
+        width: 100%;
+        height: auto;
+        /* margin: auto; */
+      }
+      .knowledge {
+        background-color: #16a34a50;
+        padding: 150px 50px 50px;
+      }
+      .icon1 {
+        width: 50px;
+        height: 50px;
+        background-color: #16a34aa6;
+        color: #ffffff;
+        padding: 5px;
+        border-radius: 10px;
+      }
+      .searsh {
+        /* background-color: bisque; */
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+      }
+      .searsh input {
+        width: 70%;
+        height: 50px;
+        border: solid 1px #0b6d2f;
+        padding: 10px;
+        border-radius: 10px;
+      }
+      .searsh input {
+      }
+      .searsh svg {
+        width: 40px;
+        height: 40px;
+        color: #0b6d2f;
+      }
+      .nav nav a {
+        background-color: #ffffff;
+        padding: 3px 20px;
+        border-radius: 20px;
+        border: solid 1px;
+      }
+      .nav {
+        /* background-color: black; */
+        width: 100%;
+        height: auto;
+      }
+      nav {
+        /* width: 60%; */
+        margin: auto;
+      }
+      .nav nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .nav nav a:hover {
+        border-radius: 20px;
+        padding: 3px 20px;
+      }
+      .nav nav a:focus {
+        background-color: #0b6d2f;
+        color: #ffffff;
+      }
+
+      .containr1 {
+        width: 93%;
+        margin: auto;
+        margin-top: 50px;
+        height: auto;
+        /* background-color: rgba(128, 255, 0, 0.281); */
+        margin-bottom: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 45.5px;
+        /* justify-content: space-between; */
+      }
+
+      .tomato {
+        position: relative;
+        width: 31%;
+        height: 450px;
+        /* margin-top: 50px; */
+        background-color: #fafff5;
+        border: 1px solid #b5d99b;
+        border-radius: 20px;
+        overflow: hidden;
+        isolation: isolate;
+      }
+      .tomato .img {
+        display: block;
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+        object-position: center;
+      }
+      .tomato::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 170px;
+        z-index: 1;
+        pointer-events: none;
+
+        background: linear-gradient(
+          to top,
+          #fafff5 0%,
+          rgba(250, 255, 245, 0.9) 15%,
+          rgba(250, 255, 245, 0.65) 35%,
+          rgba(250, 255, 245, 0) 75%
+        );
+      }
+      .tomato .maht {
+        position: relative;
+        z-index: 2;
+        padding: 20px 30px 30px;
+        background-color: #fafff5;
+        text-align: right;
+      }
+      .tomato h6 {
+        color: #176b2f;
+        font-size: 18px;
+        margin: 0 0 15px;
+      }
+      .tomato h3 {
+        font-size: 28px;
+        color: #172d22;
+        /* margin: 0 0 20px; */
+      }
+
+      .tomato h3 span {
+        color: #0bad47;
+      }
+      .tomato p {
+        font-size: 18px;
+        line-height: 1.8;
+        color: #555;
+        margin-bottom: 30px;
+      }
+
+      .tomato a {
+        display: inline-block;
+        text-decoration: none;
+        color: #0bad47;
+        font-size: 20px;
+        margin-top: 10px;
+        transition: color 0.3s ease;
+        position: relative;
+        right: 250px;
+      }
+
+      .tomato a:hover {
+        color: #087d32;
+      }
+
+      
+      @media (max-width: 768px) {
+        .tomato {
+          width: 90%;
+          margin: 30px auto;
+        }
+
+        .tomato .img {
+          height: 200px;
+        }
+
+        .tomato::after {
+          height: 200px;
+        }
+
+        .tomato h3 {
+          font-size: 24px;
+        }
+
+        .tomato p {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- مكان الهيدر -->
+    <div id="header"></div>
+
+    <div class="containr">
+      <div class="knowledge">
+        <svg
+          class="icon1"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-book-search preview-icon"
+        >
+          <path d="M11 22H5.5a1 1 0 0 1 0-5h4.501" />
+          <path d="m21 22-1.879-1.878" />
+          <path d="M3 19.5v-15A2.5 2.5 0 0 1 5.5 2H18a1 1 0 0 1 1 1v8" />
+          <circle cx="17" cy="18" r="3" />
+        </svg>
+        <h1>قاعدة المعرفة الزراعيه</h1>
+        <p>
+          مكتبة عملية من الأدلة والدروس المنظمة، تساعدك على تطوير معرفتك من
+          إعداد التربة حتى الحصاد.
+        </p>
+      </div>
+      <div class="searsh">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-search preview-icon"
+        >
+          <path d="m21 21-4.34-4.34" />
+          <circle cx="11" cy="11" r="8" />
+        </svg>
+        <input type="search" placeholder="ابحث عن محصول,تقنية,مشكلة زراعية" />
+      </div>
+      <div class="nav">
+        <nav>
+          <a href="#">الكل</a>
+          <a href="#">الفاكهة</a>
+          <a href="#">الخضروات</a>
+          <a href="#">الري </a>
+          <a href="#">التربة </a>
+          <a href="#">التسميد</a>
+          <a href="#">الحماية</a>
+        </nav>
+      </div>
+      <div class="containr1">
+        <div class="tomato">
+          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <div class="maht">
+            <h6>الخضروات</h6>
+            <h3>طماطم | <span>Tomato</span></h3>
+            <p>شرح عملي متدرج مع نصائح موسمية وقائمة مراجع قابلة للطبيق</p>
+            <a href="tomato.html">ابدأ اتعلم > </a>
+          </div>
+        </div>
+
+        <div class="tomato">
+          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <div class="maht">
+            <h6>الخضروات</h6>
+            <h3>طماطم | <span>Tomato</span></h3>
+            <p>شرح عملي متدرج مع نصائح موسمية وقائمة مراجع قابلة للطبيق</p>
+            <a href="#">ابدأ اتعلم > </a>
+          </div>
+        </div>
+
+        <div class="tomato">
+          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <div class="maht">
+            <h6>الخضروات</h6>
+            <h3>طماطم | <span>Tomato</span></h3>
+            <p>شرح عملي متدرج مع نصائح موسمية وقائمة مراجع قابلة للطبيق</p>
+            <a href="#">ابدأ اتعلم > </a>
+          </div>
+        </div>
+
+        <div class="tomato">
+          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <div class="maht">
+            <h6>الخضروات</h6>
+            <h3>طماطم | <span>Tomato</span></h3>
+            <p>شرح عملي متدرج مع نصائح موسمية وقائمة مراجع قابلة للطبيق</p>
+            <a href="#">ابدأ اتعلم > </a>
+          </div>
+        </div>
+
+        <div class="tomato">
+          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <div class="maht">
+            <h6>الخضروات</h6>
+            <h3>طماطم | <span>Tomato</span></h3>
+            <p>شرح عملي متدرج مع نصائح موسمية وقائمة مراجع قابلة للطبيق</p>
+            <a href="#">ابدأ اتعلم > </a>
+          </div>
+        </div>
+
+        <div class="tomato">
+          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <div class="maht">
+            <h6>الخضروات</h6>
+            <h3>طماطم | <span>Tomato</span></h3>
+            <p>شرح عملي متدرج مع نصائح موسمية وقائمة مراجع قابلة للطبيق</p>
+            <a href="#">ابدأ اتعلم > </a>
+          </div>
+        </div>
+
+        <div class="tomato">
+          <img
+            class="img"
+            src="imge/Gemini_Generated_Image_q9gw4dq9gw4dq9gw.jpg"
+            alt=""
+          />
+          <div class="maht">
+            <h6>الري</h6>
+            <h3>أنواع الري</h3>
+            <p>مرجع شامل لطرق الري المختلفة وكيفية وصول الماء للتربة</p>
+            <a href="Irrigation.html">أكتشف > </a>
+          </div>
+        </div>
+
+         <div class="tomato">
+          <img
+            class="img"
+            src="imge/water1.jpg"
+            alt=""
+          />
+          <div class="maht">
+            <h6>الري</h6>
+            <h3 style="font-size: 25px;">طرق الري المناسبة للمحاصيل</h3>
+            <p>دليل إرشادي لاختيار أنظمة الري المثالية لكل محصول وتجنب مشاكل الرطوبة والأمراض</p>
+            <a href="crops-irrigation.html">أكتشف > </a>
+          </div>
+        </div>
+
+        <div class="tomato">
+          <img
+            class="img"
+            src="imge/water2.jpg"
+            alt=""
+          />
+          <div class="maht">
+            <h6>الري</h6>
+            <h3 style="font-size: 25px;">احتياجات المحاصيل من المياه</h3>
+            <p>دليل إرشادك هنا تعرف علي كمية المياه المطلوبه لكل نبات</p>
+            <a href="not-time.html">أكتشف > </a>
+          </div>
+        </div>
+
+         <div class="tomato">
+          <img
+            class="img"
+            src="imge/water Time.jpg"
+            alt=""
+          />
+          <div class="maht">
+            <h6>الري</h6>
+            <h3 style="font-size: 25px;">مواعيد الري</h3>
+            <p>تجنب العطش أو زيادة المياه؛ تعرف على مواعيد الري الدقيقة لكل نبات حسب مرحلته العمرية.</p>
+            <a href="Water Time.html">أكتشف > </a>
+          </div>
+        </div>
+        
+         <div class="tomato">
+          <img
+            class="img"
+            src="imge/tasmid.jpg"
+            alt=""
+          />
+          <div class="maht">
+            <h6>الري</h6>
+            <h3 style="font-size: 25px;">التسميد</h3>
+            <p>التسميد الذكي: أعطِ محصولك العناصر الغذائية في الوقت المناسب.</p>
+            <a href="tasmid.html">إقراء وتعلم> </a>
+          </div>
+        </div>
+        
+
+
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
