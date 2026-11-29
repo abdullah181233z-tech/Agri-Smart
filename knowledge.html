@@ -81,22 +81,26 @@
       }
 
       .containr1 {
-        width: 93%;
+        width: 95%;
         margin: auto;
         margin-top: 50px;
         height: auto;
         /* background-color: rgba(128, 255, 0, 0.281); */
         margin-bottom: 40px;
         display: flex;
-        flex-wrap: wrap;
-        gap: 45.5px;
+        align-items: stretch;
+        /* flex-wrap: wrap; */
+        /* gap: 45.5px; */
         /* justify-content: space-between; */
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
       }
 
       .tomato {
         position: relative;
-        width: 31%;
-        height: 450px;
+        /* width: 31%; */
+        min-height: 450px;
         /* margin-top: 50px; */
         background-color: #fafff5;
         border: 1px solid #b5d99b;
@@ -135,6 +139,8 @@
         padding: 20px 30px 30px;
         background-color: #fafff5;
         text-align: right;
+        display: flex;
+        flex-direction: column;
       }
       .tomato h6 {
         color: #176b2f;
@@ -162,17 +168,17 @@
         text-decoration: none;
         color: #0bad47;
         font-size: 20px;
-        margin-top: 10px;
+        /* margin-top: auto; */
+        /* align-self: flex-end; */
         transition: color 0.3s ease;
-        position: relative;
-        right: 250px;
+        /* position: relative; */
+        /* right: 250px; */
       }
 
       .tomato a:hover {
         color: #087d32;
       }
 
-      
       @media (max-width: 768px) {
         .tomato {
           width: 90%;
@@ -258,7 +264,11 @@
       </div>
       <div class="containr1">
         <div class="tomato">
-          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <img
+            class="img"
+            src="imge/kie-ker-tomatoes-1561565_1920.jpg"
+            alt=""
+          />
           <div class="maht">
             <h6>الخضروات</h6>
             <h3>طماطم | <span>Tomato</span></h3>
@@ -268,7 +278,11 @@
         </div>
 
         <div class="tomato">
-          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <img
+            class="img"
+            src="imge/kie-ker-tomatoes-1561565_1920.jpg"
+            alt=""
+          />
           <div class="maht">
             <h6>الخضروات</h6>
             <h3>طماطم | <span>Tomato</span></h3>
@@ -278,7 +292,11 @@
         </div>
 
         <div class="tomato">
-          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <img
+            class="img"
+            src="imge/kie-ker-tomatoes-1561565_1920.jpg"
+            alt=""
+          />
           <div class="maht">
             <h6>الخضروات</h6>
             <h3>طماطم | <span>Tomato</span></h3>
@@ -288,7 +306,11 @@
         </div>
 
         <div class="tomato">
-          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <img
+            class="img"
+            src="imge/kie-ker-tomatoes-1561565_1920.jpg"
+            alt=""
+          />
           <div class="maht">
             <h6>الخضروات</h6>
             <h3>طماطم | <span>Tomato</span></h3>
@@ -298,7 +320,11 @@
         </div>
 
         <div class="tomato">
-          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <img
+            class="img"
+            src="imge/kie-ker-tomatoes-1561565_1920.jpg"
+            alt=""
+          />
           <div class="maht">
             <h6>الخضروات</h6>
             <h3>طماطم | <span>Tomato</span></h3>
@@ -308,7 +334,11 @@
         </div>
 
         <div class="tomato">
-          <img class="img" src="imge/kie-ker-tomatoes-1561565_1920.jpg" alt="" />
+          <img
+            class="img"
+            src="imge/kie-ker-tomatoes-1561565_1920.jpg"
+            alt=""
+          />
           <div class="maht">
             <h6>الخضروات</h6>
             <h3>طماطم | <span>Tomato</span></h3>
@@ -331,64 +361,51 @@
           </div>
         </div>
 
-         <div class="tomato">
-          <img
-            class="img"
-            src="imge/water1.jpg"
-            alt=""
-          />
+        <div class="tomato">
+          <img class="img" src="imge/water1.jpg" alt="" />
           <div class="maht">
             <h6>الري</h6>
-            <h3 style="font-size: 25px;">طرق الري المناسبة للمحاصيل</h3>
-            <p>دليل إرشادي لاختيار أنظمة الري المثالية لكل محصول وتجنب مشاكل الرطوبة والأمراض</p>
+            <h3 style="font-size: 25px">طرق الري المناسبة للمحاصيل</h3>
+            <p>
+              دليل إرشادي لاختيار أنظمة الري المثالية لكل محصول وتجنب مشاكل
+              الرطوبة والأمراض
+            </p>
             <a href="crops-irrigation.html">أكتشف > </a>
           </div>
         </div>
 
         <div class="tomato">
-          <img
-            class="img"
-            src="imge/water2.jpg"
-            alt=""
-          />
+          <img class="img" src="imge/water2.jpg" alt="" />
           <div class="maht">
             <h6>الري</h6>
-            <h3 style="font-size: 25px;">احتياجات المحاصيل من المياه</h3>
+            <h3 style="font-size: 25px">احتياجات المحاصيل من المياه</h3>
             <p>دليل إرشادك هنا تعرف علي كمية المياه المطلوبه لكل نبات</p>
             <a href="not-time.html">أكتشف > </a>
           </div>
         </div>
 
-         <div class="tomato">
-          <img
-            class="img"
-            src="imge/water Time.jpg"
-            alt=""
-          />
+        <div class="tomato">
+          <img class="img" src="imge/water Time.jpg" alt="" />
           <div class="maht">
             <h6>الري</h6>
-            <h3 style="font-size: 25px;">مواعيد الري</h3>
-            <p>تجنب العطش أو زيادة المياه؛ تعرف على مواعيد الري الدقيقة لكل نبات حسب مرحلته العمرية.</p>
+            <h3 style="font-size: 25px">مواعيد الري</h3>
+            <p>
+              تجنب العطش أو زيادة المياه؛ تعرف على مواعيد الري الدقيقة لكل نبات
+              حسب مرحلته العمرية.
+            </p>
             <a href="Water Time.html">أكتشف > </a>
           </div>
         </div>
-        
-         <div class="tomato">
-          <img
-            class="img"
-            src="imge/tasmid.jpg"
-            alt=""
-          />
+
+        <div class="tomato">
+          <img class="img" src="imge/tasmid.jpg" alt="" />
           <div class="maht">
             <h6>الري</h6>
-            <h3 style="font-size: 25px;">التسميد</h3>
+            <h3 style="font-size: 25px">التسميد</h3>
             <p>التسميد الذكي: أعطِ محصولك العناصر الغذائية في الوقت المناسب.</p>
             <a href="tasmid.html">إقراء وتعلم> </a>
           </div>
         </div>
-        
-
-
       </div>
     </div>
     <script src="main.js"></script>
