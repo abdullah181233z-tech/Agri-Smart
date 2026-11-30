@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(246, 248, 247);
+    font-family: 'Cairo', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.profile {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 35px ;
+    background-color: rgb(187, 209, 193);
+    width: 100%;
+    height: auto;
+}
+
+.profile_info {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile_info img {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+}
+
+.person_about {
+    text-align: end;
+    line-height: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.person_about span {
+    font-size: 11px;
+}
+
+.person_about h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.person_about h6 {
+    font-weight: 400;
+    color: rgb(32, 177, 73);
+}
+
+.profile button {
+    height: 30px;
+    padding: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 9px;
+    border: 1px solid rgb(177, 176, 176);
+    font-weight: 600;
+    color: rgb(40, 133, 66);
+    background-color: rgb(178, 206, 186);
+    cursor: pointer;
+}
+
+.profile button:hover {
+    background-color: rgb(131, 182, 145);
+}
+
+.contain {
+    display: flex;
+    flex-direction: column;
+    padding:  37px;
+    width: 100%;
+}
+
+.div_father {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.son {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: white;
+    padding: 15px;
+    width: 32%;
+    border: 1px solid rgb(226, 225, 225);
+    border-radius: 15px;
+    gap: 10px;
+
+}
+
+.son_details {
+    display: flex;
+    flex-direction: column;
+    text-align: end;
+    line-height: 26px;
+}
+
+.icon {
+    background-color: rgb(223, 236, 226) ;
+    border-radius: 10px;
+    height: 45px;
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon i {
+    color: green;
+}
+
+.activity_card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    padding: 25px 0 0 0;
+    gap: 25px;
+}
+
+.diagnosis-card {
+    background-color: white;
+    width: 40%;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: end;
+    border: 1px solid rgb(226, 225, 225);
+}
+
+.diagnosis-card h2  {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.diagnosis-list {
+    padding: 7px;
+}
+
+.diagnosis-item-1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 13px;
+}
+
+.diagnosis-info {
+    line-height: 25px;
+}
+
+.diagnosis-info p {
+    opacity: 0.7;
+    font-size: 13px;
+}
+
+.diagnosis-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(131, 175, 131);
+}
+
+.diagnosis-icon i {
+    color: green;
+}
+
+.activity_Diagnosis {
+    background-color: white;
+    width: 60%;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: end;
+    border: 1px solid rgb(226, 225, 225);
+}
+
+.activity_header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.activity_header a {
+    text-decoration: none;
+    color: green;
+}
+
+.activity_header h2 {
+    font-size: 32px;
+}
+
+.activity-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.activity-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 50%;
+}
+
+.activity-item-1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 5px;
+    width: 100%;
+
+}
+
+.activity-item-1 img {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.activity-name {
+    line-height: 25px;
+}
+
+.activity-name p {
+    opacity: 0.7;
+    font-size: 13px;
+}
+
+.activity-lift {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    margin-left: -20px;
+}
+
+.degree {
+    background-color: rgb(213, 240, 220);
+    border-radius: 8px;
+    width: 40px;
+    height: 24px;
+    text-align: center;
+}
+
+.degree p {
+    color: green;
+    font-size: 13px;
+}
+
+.saved-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.saved-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.saved-header a {
+    text-decoration: none;
+    color: green;
+}
+
+.saved-header p {
+    font-size: 15px;
+}
+
+.saved-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+.saved-card-1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid rgb(226, 225, 225);
+    border-radius: 10px;
+    width: 33%;
+    background-color: white;
+}
+
+.saved-card-1 img {
+    width: 65px;
+    height: 65px;
+    border-radius: 10px;
+}
+
+.saved-info {
+    text-align: end;
+    line-height: 25px;
+}
+
+.saved-info h6 {
+    color: green;
+}
